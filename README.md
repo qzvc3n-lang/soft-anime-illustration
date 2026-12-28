@@ -32,6 +32,10 @@ v2.0.0（同构优化，对齐 dancing-notes 的结构）：
 - 风格拆解、提示词、校验清单拆到 `references/`；可复用模板放 `assets/`。
 - 保留原第 8 节「最终风格定义」作为风格锚点。
 
+
+## 项目结构
+
+```text
 soft-anime-faceless-illustration/
 ├── SKILL.md                          # 优化后的主 Skill 文件
 ├── assets/
@@ -43,3 +47,17 @@ soft-anime-faceless-illustration/
     ├── negative-prompts.md           # 中文/英文反向提示词（画风/五官/结构/杂质）
     ├── production.md                 # 6 步制作流水线（输入、操作、输出、失败处理）
     └── checklist.md                  # 校验清单，含 H1–H4 硬约束与检查方法
+```
+
+## 文件说明
+
+| 路径 | 作用 |
+|---|---|
+| `SKILL.md` | 主 Skill 文件，定义触发方式、工作流、边界与核心风格逻辑 |
+| `assets/prompt-template.md` | 可复用的中英双语提示词模板，含占位符与填写示例 |
+| `references/README.md` | 引用文件索引与版本记录 |
+| `references/style-breakdown.md` | 轮廓、无五官脸部、头发、皮肤、线稿、色彩与光影规则 |
+| `references/prompts.md` | 正向提示词，含 7 段拼接顺序与完整示例 |
+| `references/negative-prompts.md` | 反向提示词，覆盖画风、五官、结构、杂质 |
+| `references/production.md` | 6 步制作流水线：输入、操作、输出、失败处理 |
+| `references/checklist.md` | 风格校验清单，含 H1–H4 硬约束与检查方法 |
