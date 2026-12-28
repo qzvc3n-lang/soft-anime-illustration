@@ -3,7 +3,7 @@ name: soft-anime-faceless-illustration
 license: MIT
 metadata:
   author: "<qzvc3n>"
-  repository: "<https://github.com/qzvc3n-lang/soft-anime-illustration/tree/main>"
+  repository: "<https://github.com/qzvc3n-lang/soft-anime-illustration>"
   version: "2.0.0"
 description: 生成清透柔和、无五官留白的日系二次元人物插画，适用于原创角色立绘、头像、人物插画与角色设定图；也用于已有角色设计的延续、换装与多版本统一，只迁移画风，不继承参考图的服饰、动作与背景。
 ---
