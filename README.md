@@ -31,3 +31,15 @@ v2.0.0（同构优化，对齐 dancing-notes 的结构）：
 - 新增独立性声明。
 - 风格拆解、提示词、校验清单拆到 `references/`；可复用模板放 `assets/`。
 - 保留原第 8 节「最终风格定义」作为风格锚点。
+
+soft-anime-faceless-illustration/
+├── SKILL.md                          # 优化后的主 Skill 文件
+├── assets/
+│   └── prompt-template.md            # 中英双语占位符提示词骨架 + 填写示例
+└── references/
+    ├── README.md                     # 引用索引 + v2.0.0 版本记录
+    ├── style-breakdown.md            # 原 2.1–2.6 风格拆解 + 第 8 节最终风格定义
+    ├── prompts.md                    # 中文/英文正向提示词（7 段顺序 + 完整示例）
+    ├── negative-prompts.md           # 中文/英文反向提示词（画风/五官/结构/杂质）
+    ├── production.md                 # 6 步制作流水线（输入、操作、输出、失败处理）
+    └── checklist.md                  # 校验清单，含 H1–H4 硬约束与检查方法
